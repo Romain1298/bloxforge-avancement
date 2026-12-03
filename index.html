@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BloxForge — Avancement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-mark">BloxForge</span>
+        <span class="logo-meta" id="updated-date"></span>
+      </div>
+      <nav class="filters" aria-label="Filtrer">
+        <button class="filter active" data-filter="all" type="button">Tout</button>
+        <button class="filter" data-filter="wip" type="button">En cours</button>
+        <button class="filter" data-filter="persos" type="button">Personnages</button>
+        <button class="filter" data-filter="monde" type="button">Monde</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Vitrine principale plein cadre : 100 % visuel -->
+    <section class="showcase">
+      <div class="showcase-frame">
+        <video src="assets/video/sanctuaire-golden-hour.mp4" poster="assets/img/hero-sanctuaire.jpg" autoplay loop muted playsinline controls></video>
+      </div>
+      <div class="showcase-bar">
+        <span class="mono-tag">DERNIER RENDU · V4</span>
+        <p>Sanctuaire modulaire, éclairage Golden Hour et les deux archétypes v4 en garde.</p>
+      </div>
+    </section>
+
+    <!-- Bandeau ultra sobre : Ce sur quoi ça avance en ce moment -->
+    <section class="roadmap-strip" id="roadmap-strip"></section>
+
+    <!-- Flux visuel des avancées -->
+    <div class="feed" id="feed"></div>
+  </main>
+
+  <!-- Lightbox plein écran -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Fermer">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-meta">
+        <strong id="lightbox-title"></strong>
+        <span id="lightbox-caption"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="entries.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
